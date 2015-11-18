@@ -1,0 +1,2 @@
+<p>If place of text (relatively from &quot;$&quot; or &quot;[]&quot;) tell, that this text must be _changed_ by the program, than this text means diapason name in .ods file, that was defined in command line by _parametr_ -d.
+If .ods file is not defined or one has not diapason with proper name,  than error will printed and the program will exit.</p><p>See <a class="tc-tiddlylink tc-tiddlylink-resolves" href="#Using%20syntax%20constructions%20together">Using syntax constructions together</a>.</p>
