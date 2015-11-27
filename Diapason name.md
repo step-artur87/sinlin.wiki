@@ -1,3 +1,0 @@
-<p>If place of text (relatively from &quot;$&quot; or &quot;[]&quot;) tell, that this text must be preprocessed, than this text means diapason name in .ods file, that was defined in command line by parametr -d.
-If .ods file is not defined or one has not diapason with proper name,  than error will printed and the program will exit.</p><pre><code>&quot;text&quot; //this is text</code></pre><pre><code>&quot;$text&quot; //this is name of diapason &quot;text&quot; in .ods file</code></pre><p>See <a class="tc-tiddlylink tc-tiddlylink-resolves" href="#Using%20syntax%20constructions%20together">Using syntax constructions together</a>.
-</p>
