@@ -1,1 +1,0 @@
-http://sourceforge.net/projects/sinlin/files/sinlin_tutorial.pdf/download
